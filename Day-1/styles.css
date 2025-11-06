@@ -1,0 +1,204 @@
+/*--------------------*\
+ # variables
+\*--------------------*/
+
+:root {
+  /**
+  * colors
+  */
+
+  --smooth-sky: hsl(152, 71%, 84%);
+  --creamy-white: hsl(42, 85%, 95%);
+  --grass-shine: hsl(88, 46%, 92%);
+  --white-1: hsl(0, 0%, 100%);
+  --white-2: hsl(0, 0%, 97%);
+  --black: hsl(0, 0%, 0%);
+
+
+  /**
+  * typography
+  */
+
+  --fs-1: 4.5rem;
+  --fs-2: 3.5rem;
+  --fs-3: 3rem;
+  --fs-4: 2.4rem;
+  --fs-5: 1.8rem;
+
+  --fw-400: 400;
+  --fw-500: 500;
+  --fw-600: 600;
+  --fw-700: 700;
+
+  --ff-quicksand: "Quicksand", sans-serif;
+  --ff-goblin-one: "Goblin One", sans-serif;
+  --ff-oxanium: "Oxanium", sans-serif;
+
+  /**
+  * gradient
+  */
+
+  --gradient-1: linear-gradient(225deg, var(--creamy-white) 40%, var(--grass-shine));
+
+
+  /**
+  * gradient
+  */
+
+  --radius-6: 6px;
+  --radius-12: 12px;
+  --radius-20: 20px;
+
+
+  /**
+  * section padding
+  */
+
+  --section-padding: 15px;
+
+  /**
+  * transition
+  */
+
+  --transition-1: 250ms ease;
+  --transition-2: 350ms ease;
+}
+
+
+/*--------------------*\
+ # reset
+\*--------------------*/
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { font-size: 10px; }
+
+body {
+  font-family: var(--ff-quicksand); 
+  font-size: 1.6rem;
+ }
+
+/*--------------------*\
+ # custom properties
+\*--------------------*/
+
+ul { list-style: none; }
+
+a { text-decoration: none; }
+
+a,
+img,
+span,
+input,
+button { display: block; }
+
+input,
+button { 
+  background-color: none;
+  border: none;
+}
+
+input { width: 100%; }
+
+button { cursor: pointer; }
+
+img { height: auto; }
+
+.w-100 { width: 100%; }
+
+.h1,
+.h2 { 
+  font-size: var(--fs-1);
+  font-weight: var(--fw-700);
+}
+
+
+/*--------------------*\
+ * calculator
+\*--------------------*/
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  background: var(--gradient-1);
+}
+
+.wrapper {
+  max-width: 350px;
+  width: 100%;
+  border: 3px solid var(--black);
+  border-radius: var(--radius-12);
+  box-shadow: 10px 10px 0 var(--black);
+  overflow: hidden;
+}
+
+.wrapper .screen {
+  text-align: end;
+  padding: 20px 15px;
+  background-color: var(--creamy-white);
+}
+
+.screen {
+  display: grid;
+  gap: 10px;
+}
+
+#result {
+  background-color: transparent;
+  text-align: right;
+  font-size: var(--fs-4);
+  font-weight: var(--fw-600);
+  font-family: var(--ff-goblin-one);
+}
+
+#span { 
+  display: block;
+  font-size: var(--fs-4);
+  font-weight: var(--fw-400);
+  font-family: var(--ff-oxanium);
+  background-color: transparent;
+  text-align: right;
+}
+
+.grid-col-span-2 {
+  grid-column: span 2;
+}
+
+.buttons {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: var(--smooth-sky);
+  padding-inline: var(--section-padding);
+  padding-block: 50px 30px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.buttons button {
+  padding-block: 20px;
+  font-size: var(--fs-5);
+  font-weight: var(--fw-600);
+  background-color: var(--creamy-white);
+  border-radius: var(--radius-12);
+  border: 2px solid var(--black);
+  box-shadow: 3px 3px 0 var(--black);
+  transition: var(--transition-1);
+}
+
+.buttons button:is(:hover, :active) {
+  box-shadow: 0px 0px 0 var(--black);
+}
+
+@media (max-width: 572px) {
+  .wrapper { height: 100svh; }
+}

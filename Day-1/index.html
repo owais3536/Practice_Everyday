@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>LEARNING HTML5 | CSS3 | JAVASCRIPT</title>
+
+    <!--
+     - google fonts link
+    -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Goblin+One&display=swap"
+     rel="stylesheet"
+     />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap"
+     rel="stylesheet"
+     />
+  </head>
+
+  <body>
+
+    <div class="container">
+
+      <div class="wrapper">
+        <div class="screen">
+          <input type="text" readonly id="result">
+          <input type="text" readonly id="span"></input>
+        </div>
+
+        <div class="buttons">
+          <button onclick="deleteLastCharacter('Del')">Del</button>
+          <button onclick="clearDisplay('C')">C</button>
+          <button onclick="appendToDisplay('/')">/</button>
+          <button onclick="appendToDisplay('%')">%</button>
+          <button onclick="appendToDisplay('1')">1</button>
+          <button onclick="appendToDisplay('2')">2</button>
+          <button onclick="appendToDisplay('3')">3</button>
+          <button onclick="appendToDisplay('*')">x</button>
+          <button onclick="appendToDisplay('4')">4</button>
+          <button onclick="appendToDisplay('5')">5</button>
+          <button onclick="appendToDisplay('6')">6</button>
+          <button onclick="appendToDisplay('+')">+</button>
+          <button onclick="appendToDisplay('7')">7</button>
+          <button onclick="appendToDisplay('8')">8</button>
+          <button onclick="appendToDisplay('9')">9</button>
+          <button onclick="appendToDisplay('-')">-</button>
+          <button onclick="appendToDisplay('0')">0</button>
+          <button onclick="appendToDisplay('.')">.</button>
+
+          <button onclick="calculate('Return')" class="grid-col-span-2">=</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- custom js link -->
+    <script src="app.js"></script>
+
+    <!-- ion-icon link -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
